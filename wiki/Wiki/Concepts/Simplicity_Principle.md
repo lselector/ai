@@ -12,7 +12,7 @@ The main design rule in this repo. Choose the simplest
 architecture that still does the whole job, and make any
 added component justify itself with evidence. It is a
 global Claude Code rule and the first principle of the
-[[RAG Knowledge Base Design]].
+[[RAG_Knowledge_Base_Design]].
 
 ## What it looks like in practice
 
@@ -42,4 +42,4 @@ fuse together.
 - `dot_claude/rules/simplicity.md`
 - `dot_claude/rules/modularity.md`
 - `rag2026/rag-knowledge-base-design.md` (The Principles)
-- [[dot_claude Setup]]
+- [[dot_claude_Setup]]

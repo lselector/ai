@@ -42,7 +42,7 @@ Imports go one way: the CLI and the server both use
 - The design is a generic version of the context wikis in
   the `context-wiki` and `infra_book` repos.
 
-Part of the [[dot_claude Setup]].
+Part of the [[dot_claude_Setup]].
 
 ## Sources
 

@@ -14,13 +14,13 @@ document, and the author's Claude Code setup.
 
 ## Where to start
 
-- The course: [[AI Training Curriculum]].
-- RAG, small to large: [[Retrieval Augmented Generation]],
-  then [[RAG Demo App]], then [[RAG Knowledge Base Design]].
-- Chat UIs: [[mychat Chatbots]] and [[FastHTML]].
-- Claude Code: [[dot_claude Setup]], [[Wiki Tools]],
-  [[Dev vs Runtime Agent Config]].
-- Why things are built small: [[Simplicity Principle]].
+- The course: [[AI_Training_Curriculum]].
+- RAG, small to large: [[Retrieval_Augmented_Generation]],
+  then [[RAG_Demo_App]], then [[RAG_Knowledge_Base_Design]].
+- Chat UIs: [[mychat_Chatbots]] and [[FastHTML]].
+- Claude Code: [[dot_claude_Setup]], [[Wiki_Tools]],
+  [[Dev_vs_Runtime_Agent_Config]].
+- Why things are built small: [[Simplicity_Principle]].
 
 The topic plan is in [[Topics]]; every page is listed in
 [[Index]].

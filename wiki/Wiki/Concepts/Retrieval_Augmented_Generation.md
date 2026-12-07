@@ -13,7 +13,7 @@ documents are split into chunks and embedded as vectors.
 The question is embedded the same way, the closest chunks
 are retrieved, and the LLM writes an answer from them.
 
-The [[AI Training Curriculum]] lists five steps:
+The [[AI_Training_Curriculum]] lists five steps:
 
 1. Convert the text into vectors in a vector database.
 2. Convert the question into a vector.
@@ -23,11 +23,11 @@ The [[AI Training Curriculum]] lists five steps:
 
 ## In this repo
 
-- [[RAG Demo App]] is the teaching version: one process,
+- [[RAG_Demo_App]] is the teaching version: one process,
   sentence-based chunks, a small embedding model, top 3
   to 5 matches, no re-ranking. See also
-  [[Strict RAG Mode]].
-- [[RAG Knowledge Base Design]] is the production-scale
+  [[Strict_RAG_Mode]].
+- [[RAG_Knowledge_Base_Design]] is the production-scale
   version for millions of documents. It searches three
   ways (vectors, BM25 keywords, a document graph), filters
   by access rights in SQL before ranking, and requires

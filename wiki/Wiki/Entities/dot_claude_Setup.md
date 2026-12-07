@@ -19,10 +19,10 @@ points to.
 - `rules/`: one topic per file. Simplicity, modularity,
   Python formatting, terse replies, prose style,
   hyphenated skill names, README upkeep, wiki upkeep, and
-  vanilla-JS web development. See [[Simplicity Principle]].
+  vanilla-JS web development. See [[Simplicity_Principle]].
 - `skills/`: `design-doc`, `humanize`, `wiki-init`,
   `wiki-update`, `wiki-serve`.
-- `wiki/`: the [[Wiki Tools]].
+- `wiki/`: the [[Wiki_Tools]].
 
 ## Install notes
 

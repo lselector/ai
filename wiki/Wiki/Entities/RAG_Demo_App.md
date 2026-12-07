@@ -31,7 +31,7 @@ chunks of 3 sentences with NLTK, and embeds them with the
 `all-MiniLM-L6-v2` sentence-transformers model. Replies
 stream over a websocket (`/wscon`).
 
-The chat prompt depends on [[Strict RAG Mode]].
+The chat prompt depends on [[Strict_RAG_Mode]].
 
 ## Gotchas
 
@@ -57,4 +57,4 @@ The chat prompt depends on [[Strict RAG Mode]].
 - `demo_RAG/rag_unix/rag_faiss.py`,
   `rag_chromadb.py`, `rag_milvus.py`
 - `demo_RAG/rag_unix/start_milvus.bash`
-- Related: [[Retrieval Augmented Generation]]
+- Related: [[Retrieval_Augmented_Generation]]

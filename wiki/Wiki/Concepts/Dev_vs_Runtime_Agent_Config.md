@@ -8,7 +8,7 @@ timestamp: 2026-09-15T00:00:00Z
 
 # Dev vs Runtime Agent Config
 
-An app built with the [[Claude Agent SDK]] meets an agent
+An app built with the [[Claude_Agent_SDK]] meets an agent
 twice: Claude Code while you develop it, and the app's own
 agent while it serves users. Coding rules must not leak
 into the business agent. The fix is two separate

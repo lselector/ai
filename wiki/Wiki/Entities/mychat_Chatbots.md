@@ -11,7 +11,7 @@ timestamp: 2026-09-15T00:00:00Z
 Four small chat apps, one per framework, so a learner can
 compare how each one handles a conversation. Each folder
 has a `run.sh`. They are the coding task for Lesson 5 of
-the [[AI Training Curriculum]].
+the [[AI_Training_Curriculum]].
 
 | Folder | UI | Model |
 |---|---|---|
@@ -21,7 +21,7 @@ the [[AI Training Curriculum]].
 | `mychat/streamlit-openai/` | Streamlit | OpenAI |
 
 The later chat work moved to [[FastHTML]], which led to
-the [[RAG Demo App]].
+the [[RAG_Demo_App]].
 
 ## Sources
 

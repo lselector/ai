@@ -17,10 +17,10 @@ date from then.
 
 1. Generative AI basics: transformers, GANs, diffusion.
 2. Recent AI updates (videos), plus an intro to
-   [[Retrieval Augmented Generation]].
+   [[Retrieval_Augmented_Generation]].
 3. Running models locally with [[Ollama]] and LM Studio.
 4. LangChain.
-5. Simple chatbots, see [[mychat Chatbots]].
+5. Simple chatbots, see [[mychat_Chatbots]].
 6. Moving from ChromaDB to PostgreSQL with `pgvector`.
 7. A local embedding model picked from the MTEB
    leaderboard.
@@ -31,7 +31,7 @@ date from then.
 11. and 12. Fine-tuning and training (headings only, no
     content yet).
 
-The later hands-on work, the [[RAG Demo App]], went a
+The later hands-on work, the [[RAG_Demo_App]], went a
 different way from lessons 6 to 8. It uses FAISS,
 ChromaDB or Milvus instead of PostgreSQL, and as of
 2026-09 it calls Claude instead of a local model.

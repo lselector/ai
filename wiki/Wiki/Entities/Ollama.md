@@ -16,7 +16,7 @@ calls through the `ollama` package.
 
 ## In this repo
 
-- Lesson 3 of the [[AI Training Curriculum]] starts
+- Lesson 3 of the [[AI_Training_Curriculum]] starts
   with it.
 - `ai_tests/test1_ollama.py` and
   `test2_ollama_stream.py` are the smallest examples;
@@ -24,8 +24,8 @@ calls through the `ollama` package.
 - `bin/update_ollama_mac.bash` and
   `update_ollama_linux.bash` upgrade it.
 - `mychat/chainlit-ollama/` is a chat UI on it, see
-  [[mychat Chatbots]].
-- The [[RAG Demo App]] used it until it switched to
+  [[mychat_Chatbots]].
+- The [[RAG_Demo_App]] used it until it switched to
   Claude. Its start scripts still check `OLLAMA_MODEL`.
 
 ## Sources

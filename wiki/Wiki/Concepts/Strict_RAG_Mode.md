@@ -8,7 +8,7 @@ timestamp: 2026-09-15T00:00:00Z
 
 # Strict RAG Mode
 
-A switch in the [[RAG Demo App]] chat UI. In strict mode
+A switch in the [[RAG_Demo_App]] chat UI. In strict mode
 the model may answer only from the uploaded files. In
 non-strict mode the retrieved context is a hint and the
 model can fall back on what it already knows.
@@ -28,7 +28,7 @@ It is done with prompt text alone, in `do_chat()` in
   sent.
 
 Nothing checks the answer afterwards. The model is
-trusted to obey the prompt. [[RAG Knowledge Base Design]]
+trusted to obey the prompt. [[RAG_Knowledge_Base_Design]]
 treats this differently: every claim needs a verified
 citation, and "I don't know" is graded as a skill.
 

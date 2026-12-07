@@ -2,7 +2,7 @@
 
 Persistent knowledge base for this project: interlinked
 Markdown pages in Open Knowledge Format (OKF). Agents
-search it with find and grep and follow `[[Page Name]]`
+search it with find and grep and follow `[[Page_Name]]`
 links; people can browse it as a local website.
 
 - `Inbox/` - unsorted notes waiting to be filed.

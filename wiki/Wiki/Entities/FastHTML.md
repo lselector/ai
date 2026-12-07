@@ -22,7 +22,7 @@ JavaScript front end. Install with
   CRUD app, chat against OpenAI, Mistral, Llama 3.1 and
   Claude, file upload, and a RAG chat on Milvus
   (`test04_chat_rag_milvus.py`).
-- [[RAG Demo App]] is the cleaned-up result. It uses
+- [[RAG_Demo_App]] is the cleaned-up result. It uses
   `hx_swap_oob` to append chat messages and a websocket
   route to stream replies.
 - `demo_AI_NEWSLETTER/scrape_ui_fasthtml` is a scraper UI,

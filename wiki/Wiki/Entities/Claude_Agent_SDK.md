@@ -16,12 +16,12 @@ skills.
 
 The notes in `claude_howto/` deal with one question:
 keeping development configuration away from the deployed
-agent. See [[Dev vs Runtime Agent Config]].
+agent. See [[Dev_vs_Runtime_Agent_Config]].
 
 The plain Anthropic API client is separate. It appears in
 `ai_tests/test5_Claude.py`,
 `ai_tests/test6_Claude_stream_chat.py` and the
-[[RAG Demo App]], which call `anthropic.Anthropic()` or
+[[RAG_Demo_App]], which call `anthropic.Anthropic()` or
 `AsyncAnthropic()` directly and read `ANTHROPIC_API_KEY`
 from the environment.
 

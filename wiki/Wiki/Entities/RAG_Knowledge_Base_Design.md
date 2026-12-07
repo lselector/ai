@@ -21,7 +21,7 @@ for requirements, technology choices and risks.
   search (`pgvector`, HNSW), BM25 keyword search
   (`pg_search`), the job queue (`SKIP LOCKED`), agent
   memory and the audit log. There is no vector database,
-  broker or graph database. See [[Simplicity Principle]].
+  broker or graph database. See [[Simplicity_Principle]].
 - The corpus comes to roughly 20 to 25 million chunks,
   small enough for one well-provisioned server. Scaling
   gates (over 50 million chunks, p95 latency over 2
@@ -42,9 +42,9 @@ for requirements, technology choices and risks.
 - Dependencies must be at least 30 days old and pinned.
 
 It is a scaled-up answer to the same problem as the
-[[RAG Demo App]]. The companion `design-doc-how-to.md`
+[[RAG_Demo_App]]. The companion `design-doc-how-to.md`
 turns the process into a general method, which became the
-`design-doc` skill in the [[dot_claude Setup]].
+`design-doc` skill in the [[dot_claude_Setup]].
 
 ## Sources
 
@@ -52,4 +52,4 @@ turns the process into a general method, which became the
   "The Temptation of Shiny Infrastructure", Appendix B)
 - `rag2026/README.md`
 - `rag2026/design-doc-how-to.md`
-- Related: [[Retrieval Augmented Generation]]
+- Related: [[Retrieval_Augmented_Generation]]
