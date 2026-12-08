@@ -1,0 +1,15 @@
+,,s - Please make a short 100-120 words plain text 
+(no markup, no link references) summary as bulleted list. 
+Start with title (20-40 chars), followed by the list, 
+followed by the main URLs for this topic. 
+Please try to include all main topics. 
+Start with the main striking achievement or feature. 
+Include who (name, country, location), what, when, 
+where, problem-solution, achievement-importance - 
+ 
+
+,,g - please use white background and bright colors 
+to generate concise minimalistic and clear image illustration
+(just the main ideas) for this -     
+
+ 
