@@ -21,6 +21,11 @@ YAML frontmatter that has at least a `type`. Page names
 are file names without `.md` and are unique across the
 wiki. Start reading at `Dashboards/Index.md`.
 
+File and folder names use only letters, digits, `_` and
+`-`, plus one `.` before the extension: `Node_js.md`,
+never `Node.js.md` or `Node js.md`. No spaces, quotes or
+other characters; `check` reports them as errors.
+
 The tools live outside the repo, in `~/.claude/wiki/`:
 
 ```bash
